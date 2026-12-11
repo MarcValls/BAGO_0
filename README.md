@@ -1,5 +1,11 @@
 # BAGO v4.10.0 — candidato de release
 
+> **Alcance de este repositorio · 11/12/2026**
+>
+> Este repositorio conserva una línea de desarrollo de BAGO 4.x. La presentación actual de **ALIFE Memories y BAGO5** está en [alifememories.com](https://alifememories.com/) y su distribución pública en [bago5-public](https://github.com/MarcValls/bago5-public).
+>
+> Las versiones, instaladores y evidencias que siguen pertenecen a la línea descrita aquí; no acreditan el estado de ALIFE ni el de las distribuciones actuales de BAGO5. Se conservan el código, los contratos y el historial de este proyecto.
+
 [![Version](https://img.shields.io/badge/version-4.10.0-blue)]()
 [![CI](https://github.com/MarcValls/BAGO/actions/workflows/canonical-ci.yml/badge.svg)](https://github.com/MarcValls/BAGO/actions/workflows/canonical-ci.yml)
 [![Python](https://img.shields.io/badge/python-3.14%2B-blue)]()
